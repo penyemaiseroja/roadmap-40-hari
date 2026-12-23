@@ -60,9 +60,9 @@ elif op == "/":
 else:
     print("error: tanda operasional tidak terdaftar")
 #soal 10
-m1 = int(input("masukkan angka ke-1"))    
-m2 = int(input("masukkan angka ke-2"))
-m3 = int(input("masukkan angka ke-3"))
+m1 = int(input("masukkan angka ke-1: "))    
+m2 = int(input("masukkan angka ke-2: "))
+m3 = int(input("masukkan angka ke-3: "))
 if m1 > m2 and m1 > m3:
     print(m1)
 elif m2 > m1 and m2 > m3:
