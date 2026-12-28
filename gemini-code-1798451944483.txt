@@ -1,0 +1,6 @@
+id_mhs,nama,jurusan,umur,nilai
+1,Sayasa,TRPL,20,88
+2,Adam,TRPL,20,92
+3,Budi,RPL,21,75
+4,Siti,RPL,19,85
+5,Dina,TRPL,21,
