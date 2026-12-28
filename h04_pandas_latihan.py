@@ -50,6 +50,7 @@ print(mean)
 gender_survive = df.groupby("Sex")["Survived"].mean()
 print(gender_survive)
 
+#merge tabel?
 tabel_pelabuhan = pd.DataFrame({
     "Embarked": ["S", "C", "Q"],
     "nama_pelabuhan": ["Southampton", "Cherbourg", "Queenstown"]
